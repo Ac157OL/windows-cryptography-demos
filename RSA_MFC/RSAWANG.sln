@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.37027.11
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "RSAWANG", "RSAWANG.vcxproj", "{ABA772DD-A021-405F-ABCD-08D6A599E97C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x86 = Debug|x86
+		Release|x86 = Release|x86
+		Template|x86 = Template|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{ABA772DD-A021-405F-ABCD-08D6A599E97C}.Debug|x86.ActiveCfg = Debug|Win32
+		{ABA772DD-A021-405F-ABCD-08D6A599E97C}.Debug|x86.Build.0 = Debug|Win32
+		{ABA772DD-A021-405F-ABCD-08D6A599E97C}.Release|x86.ActiveCfg = Release|Win32
+		{ABA772DD-A021-405F-ABCD-08D6A599E97C}.Release|x86.Build.0 = Release|Win32
+		{ABA772DD-A021-405F-ABCD-08D6A599E97C}.Template|x86.ActiveCfg = Template|Win32
+		{ABA772DD-A021-405F-ABCD-08D6A599E97C}.Template|x86.Build.0 = Template|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E5E93192-33C0-45D3-917B-45A3CE73CF96}
+	EndGlobalSection
+EndGlobal

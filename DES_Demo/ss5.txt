@@ -1,0 +1,11 @@
+CString getMidKeyi(int lun)
+{
+	CString key;
+	C=midkey56.Mid(0,28);
+	D=midkey56.Mid(28,28);
+	C=leftRotate(C,left[lun]);
+	D=leftRotate(D,left[lun]);
+	key=C+D;
+	key=convert(key,PC2,48);//56位经PC2转换为48位
+	return key;
+}

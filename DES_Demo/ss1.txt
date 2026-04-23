@@ -1,0 +1,15 @@
+CString leftRotate(CString s, int n)
+{
+	CString str;
+	//得到右边部分
+	for(int i=n;i<s.GetLength();i++)
+	{
+		str+=s.GetAt(i);
+	}
+	//得到左边部分
+	for(i=0;i<n;i++)
+	{
+		str+=s.GetAt(i);
+	}
+	return str;
+}

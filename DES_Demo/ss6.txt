@@ -1,0 +1,77 @@
+//6位数据通过SBOX，转为4位数据
+String Sbox(CString s,int l)
+{
+	CString afterBox;
+	int row=0;
+	int col=0;
+	//把进入SBOX的六位二进制形式的字符串每位转换成实际的整型0和1
+	int x[6];
+	for(int i=0;i<6;i++)
+	{
+		if(s.GetAt(i)=='1')
+			x[i]=1;
+		else if(s.GetAt(i)=='0')
+			x[i]=0;
+	}
+	//第一位和第6位决定行
+	row+=(x[0]*2+x[5]);
+	//第2至5位决定列
+	col+=(x[1]*8+x[2]*4+x[3]*2+x[4]);
+	//取出整型
+	int result=S[l][row][col];
+	//转换成二进制形式字符串
+	switch(result)
+	{
+	case 0:
+		afterBox="0000";
+		break;
+	case 1:
+		afterBox="0001";
+		break;
+	case 2:
+		afterBox="0010";
+		break;
+	case 3:
+		afterBox="0011";
+		break;
+	case 4:
+		afterBox="0100";
+		break;
+	case 5:
+		afterBox="0101";
+		break;
+	case 6:
+		afterBox="0110";
+		break;
+	case 7:
+		afterBox="0111";
+		break;
+	case 8:
+		afterBox="1000";
+		break;
+	case 9:
+		afterBox="1001";
+		break;
+	case 10:
+		afterBox="1010";
+		break;
+	case 11:
+		afterBox="1011";
+		break;	
+	case 12:
+		afterBox="1100";
+		break;
+	case 13:
+		afterBox="1101";
+		break;
+	case 14:
+		afterBox="1110";
+		break;
+	case 15:
+		afterBox="1111";
+		break;
+	default:
+		break;
+	}
+	return afterBox;
+}

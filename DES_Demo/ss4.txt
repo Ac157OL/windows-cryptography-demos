@@ -1,0 +1,6 @@
+//把明文转换成二进制
+mingwen=hexToBinary(mingwen);
+//把密钥转换成二进制
+key=hexToBinary(key);
+//明文进行IP变换
+CString m1=convert(mingwen,IP,64);

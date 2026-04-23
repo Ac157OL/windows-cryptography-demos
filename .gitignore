@@ -1,0 +1,33 @@
+# Visual Studio workspace and user-specific files
+.vs/
+*.user
+*.suo
+*.ncb
+*.opt
+*.plg
+*.aps
+*.ipch
+*.pdb
+*.ilk
+*.idb
+*.obj
+*.pch
+*.res
+*.recipe
+*.log
+*.tlog
+*.lastbuildstate
+*.db
+*.vsidx
+*.sqlite
+*FileListAbsolute.txt
+
+# Build directories
+Debug/
+Release/
+x64/
+ipch/
+
+# Temporary backups
+Backup/
+Backup1/

@@ -1,0 +1,301 @@
+//Microsoft Developer Studio generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// Chinese (中国) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_CHS)
+#ifdef _WIN32
+LANGUAGE LANG_CHINESE, SUBLANG_CHINESE_SIMPLIFIED
+#pragma code_page(936)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_CHS)\r\n"
+    "#ifdef _WIN32\r\n"
+    "LANGUAGE 4, 2\r\n"
+    "#pragma code_page(936)\r\n"
+    "#endif //_WIN32\r\n"
+    "#include ""res\\DES_Demo.rc2""  // non-Microsoft Visual C++ edited resources\r\n"
+    "#include ""l.chs\\afxres.rc""          // Standard components\r\n"
+    "#endif\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDR_MAINFRAME           ICON    DISCARDABLE     "res\\DES_Demo.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_ABOUTBOX DIALOG DISCARDABLE  0, 0, 235, 55
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "关于 DES_Demo"
+FONT 9, "宋体"
+BEGIN
+    ICON            IDR_MAINFRAME,IDC_STATIC,11,17,20,20
+    LTEXT           "DES_Demo 1.0 版",IDC_STATIC,40,10,119,8,SS_NOPREFIX
+    LTEXT           "版权所有 (C) 2008",IDC_STATIC,40,25,119,8
+    DEFPUSHBUTTON   "确定",IDOK,178,7,50,14,WS_GROUP
+END
+
+IDD_DES_DEMO_DIALOG DIALOGEX 0, 0, 528, 444
+STYLE DS_MODALFRAME | DS_CONTEXTHELP | WS_MINIMIZEBOX | WS_POPUP | 
+    WS_VISIBLE | WS_CAPTION | WS_SYSMENU
+EXSTYLE WS_EX_APPWINDOW
+CAPTION "DES加/解密_示例"
+FONT 9, "宋体"
+BEGIN
+    EDITTEXT        IDC_MINGWEN,24,158,158,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_KEY,24,183,158,14,ES_AUTOHSCROLL
+    LTEXT           "KEY",IDC_STATIC,189,187,13,8
+    LTEXT           "Input",IDC_STATIC,188,162,21,8
+    EDITTEXT        IDC_L0,24,208,62,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_R0,127,208,55,14,ES_AUTOHSCROLL
+    LTEXT           "L",IDC_STATIC,92,211,8,8
+    LTEXT           "R",IDC_STATIC,190,211,8,8
+    EDITTEXT        IDC_KI,24,233,158,14,ES_AUTOHSCROLL
+    LTEXT           "K",IDC_STATIC,189,236,8,8
+    EDITTEXT        IDC_KI_XOR_ER,24,283,158,14,ES_AUTOHSCROLL
+    LTEXT           "(+)",IDC_STATIC,188,287,13,8
+    EDITTEXT        IDC_SOBX,24,308,158,14,ES_AUTOHSCROLL
+    LTEXT           "Sbox()",IDC_STATIC,187,311,25,8
+    EDITTEXT        IDC_FRESULT,24,332,158,14,ES_AUTOHSCROLL
+    LTEXT           "f(R,K)",IDC_STATIC,186,335,25,8
+    EDITTEXT        IDC_L_REGETED,24,357,62,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_R_REGETED,127,357,55,14,ES_AUTOHSCROLL
+    LTEXT           "L",IDC_STATIC,92,360,8,8
+    LTEXT           "R",IDC_STATIC,190,360,8,8
+    EDITTEXT        IDC_FINALRESULT,24,381,158,14,ES_AUTOHSCROLL
+    LTEXT           "Output",IDC_STATIC,185,385,25,8
+    PUSHBUTTON      "初始化",IDC_IPUT,215,158,50,14
+    PUSHBUTTON      "计算E(R)",IDC_GETER,215,233,50,14
+    PUSHBUTTON      "S盒变换",IDC_THROUGHBOX,215,283,50,14
+    PUSHBUTTON      "计算函数f",IDC_GETF,215,308,50,14
+    PUSHBUTTON      "下一轮",IDC_REGET_LR,215,332,50,14
+    PUSHBUTTON      "P-1变换",IDC_IP_R,215,381,50,14
+    EDITTEXT        IDC_ER,24,258,158,14,ES_AUTOHSCROLL
+    LTEXT           "E(R)",IDC_STATIC,189,261,17,8
+    PUSHBUTTON      "E(R) xor Ki",IDC_XOR,215,258,50,14
+    PUSHBUTTON      "密钥i",IDC_GETKI,215,208,50,14
+    EDITTEXT        IDC_LUN,75,133,55,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_I,196,237,10,12,ES_AUTOHSCROLL | WS_DISABLED | NOT 
+                    WS_BORDER
+    EDITTEXT        IDC_I2,98,212,12,12,ES_AUTOHSCROLL | WS_DISABLED | NOT 
+                    WS_BORDER
+    EDITTEXT        IDC_I3,195,212,11,12,ES_AUTOHSCROLL | WS_DISABLED | NOT 
+                    WS_BORDER
+    EDITTEXT        IDC_I4,98,361,12,12,ES_AUTOHSCROLL | WS_DISABLED | NOT 
+                    WS_BORDER
+    EDITTEXT        IDC_I5,195,361,9,12,ES_AUTOHSCROLL | WS_DISABLED | NOT 
+                    WS_BORDER
+    GROUPBOX        "16轮DES加密",IDC_STATIC,15,120,259,288
+    LTEXT           "轮",IDC_STATIC,134,137,9,8
+    GROUPBOX        "一次一轮",IDC_STATIC,289,120,222,288
+    PUSHBUTTON      "GO",IDC_NEXT,367,133,50,14
+    EDITTEXT        IDC_ONETIMERESULT,299,158,200,237,ES_MULTILINE | 
+                    WS_VSCROLL
+    PUSHBUTTON      "退出",IDC_EXIT,423,418,50,14
+    PUSHBUTTON      "源代码",IDC_SCODE,341,418,50,14
+    GROUPBOX        "文件加密",IDC_STATIC,15,6,496,108
+    LTEXT           "源文件",IDC_STATIC,24,26,25,8
+    LTEXT           "加密文件",IDC_STATIC,24,47,33,8
+    LTEXT           "解密文件",IDC_STATIC,24,69,33,8
+    EDITTEXT        IDC_SOURCE,75,22,352,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_OBJECT,75,44,352,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_OBJECT2,75,67,352,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "打开",IDC_OPENS,439,22,50,14
+    PUSHBUTTON      "打开",IDC_SAVEE,439,44,50,14
+    PUSHBUTTON      "浏览",IDC_SAVED,439,67,50,14
+    PUSHBUTTON      "加密",IDC_ENCRYPT,263,90,50,14
+    PUSHBUTTON      "解密",IDC_DECRYPT,334,90,50,14
+    EDITTEXT        IDC_KEY2,75,90,158,14,ES_AUTOHSCROLL
+    LTEXT           "密钥(16进制)",IDC_STATIC,24,93,49,8
+    EDITTEXT        IDC_SPEED,427,89,62,14,ES_AUTOHSCROLL
+    LTEXT           "速度",IDC_STATIC,395,92,17,8
+END
+
+IDD_SCODE DIALOG DISCARDABLE  0, 0, 344, 318
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "部分源代码"
+FONT 9, "宋体"
+BEGIN
+    GROUPBOX        "基本操作",IDC_STATIC,7,7,69,135
+    PUSHBUTTON      "循环左移",IDC_LFTROTATE,15,23,50,14
+    PUSHBUTTON      "异或",IDC_XOR,15,63,50,14
+    PUSHBUTTON      "置换算法",IDC_ZHIHUAN,15,103,50,14
+    GROUPBOX        "源代码",IDC_STATIC,87,7,236,273
+    GROUPBOX        "加密操作(部分)",IDC_STATIC,7,150,68,130
+    PUSHBUTTON      "IP置换",IDC_IPZHIHUAN,15,169,50,14
+    PUSHBUTTON      "16轮密钥",IDC_GETKIE,15,208,50,14
+    PUSHBUTTON      "返回",IDC_CLOSE,142,291,50,14
+    EDITTEXT        IDC_SOURCECODE,99,23,208,235,ES_MULTILINE | 
+                    ES_AUTOVSCROLL | ES_AUTOHSCROLL | WS_VSCROLL | 
+                    WS_HSCROLL
+    PUSHBUTTON      "S_BOX",IDC_SBOXSBOX,15,244,50,14
+END
+
+
+#ifndef _MAC
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,1
+ PRODUCTVERSION 1,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "080404B0"
+        BEGIN
+            VALUE "CompanyName", "\0"
+            VALUE "FileDescription", "DES_Demo Microsoft 基础类应用程序\0"
+            VALUE "FileVersion", "1, 0, 0, 1\0"
+            VALUE "InternalName", "DES_Demo\0"
+            VALUE "LegalCopyright", "版权所有 (C) 2008\0"
+            VALUE "LegalTrademarks", "\0"
+            VALUE "OriginalFilename", "DES_Demo.EXE\0"
+            VALUE "ProductName", "DES_Demo 应用程序\0"
+            VALUE "ProductVersion", "1, 0, 0, 1\0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x804, 1200
+    END
+END
+
+#endif    // !_MAC
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO DISCARDABLE 
+BEGIN
+    IDD_ABOUTBOX, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 228
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 48
+    END
+
+    IDD_DES_DEMO_DIALOG, DIALOG
+    BEGIN
+        VERTGUIDE, 439
+        VERTGUIDE, 489
+        HORZGUIDE, 22
+        HORZGUIDE, 44
+        HORZGUIDE, 67
+        HORZGUIDE, 120
+    END
+
+    IDD_SCODE, DIALOG
+    BEGIN
+        VERTGUIDE, 15
+        HORZGUIDE, 23
+        HORZGUIDE, 244
+        HORZGUIDE, 258
+        HORZGUIDE, 280
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDS_ABOUTBOX            "关于 DES_Demo(&A)..."
+END
+
+#endif    // Chinese (中国) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_CHS)
+#ifdef _WIN32
+LANGUAGE 4, 2
+#pragma code_page(936)
+#endif //_WIN32
+#include "res\DES_Demo.rc2"  // non-Microsoft Visual C++ edited resources
+#include "l.chs\afxres.rc"          // Standard components
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+
